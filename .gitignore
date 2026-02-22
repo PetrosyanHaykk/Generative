@@ -1,0 +1,15 @@
+ml_env/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+*.pth
+*.pt
+*.ckpt
+*.keras
+data/
+datasets/
+*.zip
+*.rar
+*.7z
